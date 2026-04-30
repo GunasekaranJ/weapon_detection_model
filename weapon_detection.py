@@ -10,8 +10,8 @@ from datetime import datetime
 from collections import defaultdict
 
 # ── Telegram Config ──────────────────────────────────────────────────────────
-TELEGRAM_TOKEN = "8081506947:AAGWmhayGDVgmQGFdIONGNqcITOMdbUmve4"       # from BotFather
-TELEGRAM_CHAT_ID = "6170461072"       # from getUpdates
+TELEGRAM_TOKEN = ""       # from BotFather
+TELEGRAM_CHAT_ID = ""       # from getUpdates
 
 def send_telegram_alert(label, confidence, frame):
     """Send photo + caption to Telegram."""
